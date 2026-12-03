@@ -1,4 +1,4 @@
-# Unsupervised_Learning_Project
+# Unsupervised Learning Project
 ## Overview
 An unsupervised machine learning project exploring clustering methodologies to identify patterns and segment observations in a large-scale healthcare dataset containing 10 years of patient and hospitalization records.
 
