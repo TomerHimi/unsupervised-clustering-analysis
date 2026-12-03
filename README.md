@@ -8,6 +8,3 @@ An unsupervised machine learning project exploring clustering methodologies to i
 - Cluster evaluation using Silhouette Score, Elbow Method, and Bayesian Information Criterion (BIC).
 - Dimensionality reduction and visualization using PCA and MDS.
 - Cluster profiling and interpretation through statistical analysis.
-
-## Key Skills
-Unsupervised Machine Learning | Clustering | Exploratory Data Analysis | Feature Engineering | Statistical Analysis | Model Evaluation | Data Visualization
